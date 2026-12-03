@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+coverage
+npm-debug.log*
+Dockerfile*
+docker-compose*.yml
+README.md
+tests
+postman
